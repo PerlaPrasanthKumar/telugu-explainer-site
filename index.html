@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-<meta name="description" content="Learn to make Telugu explainer videos with AI. Course by Prasanth Kumar, ₹199.">
+<meta name="description" content="Learn to make Telugu explainer videos with AI. Course by Prasanth Kumar, ₹699, now ₹199.">
 <style>:root{padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}body{margin:0}img{max-width:100%}[hidden]{display:none!important}</style>
 <title>Telugu Explainer</title>
 <meta name="claude:viewport-fit-sides" content="cover">
@@ -103,6 +103,20 @@ body::before{content:"";position:fixed;inset:0 0 auto;height:env(safe-area-inset
 .feature li::before{content:"✓";flex:none;width:20px;height:20px;border-radius:50%;background:#fff;color:var(--accent);font-size:12px;font-weight:800;display:grid;place-items:center;margin-top:2px}
 .price-row{display:flex;align-items:baseline;gap:12px;flex-wrap:wrap;margin-top:24px}
 .price-row b{font-family:var(--display);font-size:44px}
+.price-row s,
+.offer-old {
+  font-size: 1.3em;
+  color: rgba(255,255,255,.72);
+  text-decoration: line-through;
+  text-decoration-thickness: 2px;
+  margin-right: 4px;
+}
+
+.offer-price {
+  font-family: var(--display);
+  font-size: 1em;
+  font-weight: 800;
+}
 .price-row span{opacity:.85;font-size:14px}
 .feature .ctas{display:flex;gap:10px;flex-wrap:wrap;margin-top:18px}
 .feature .btn{border-color:rgba(255,255,255,.6);color:#fff}
@@ -200,6 +214,37 @@ footer b{color:var(--fg)}
 .book b{display:block;font-size:15px}
 .book small{display:block;color:var(--muted);font-size:12px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
 .book .btn{padding:11px 18px;font-size:14px;flex:none}
+.intro-video {
+  padding: 60px 6%;
+  text-align: center;
+  background: #0b0b0b;
+}
+
+.video-heading h2 {
+  color: #fff;
+  font-size: 32px;
+  margin-bottom: 10px;
+}
+
+.video-heading p {
+  color: #aaa;
+  margin-bottom: 25px;
+}
+
+.intro-video video {
+  width: 100%;
+  max-width: 900px;
+  border-radius: 16px;
+  border: 1px solid #333;
+}
+.intro-video video {
+  width: 100%;
+  max-width: 900px;
+  aspect-ratio: 16 / 9;
+  object-fit: cover;
+  border-radius: 16px;
+  background: #111;
+}
 
 @media (prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}}
 </style>
@@ -229,10 +274,22 @@ footer b{color:var(--fg)}
     <div>
       <div class="eyebrow">Telugu explainer videos · made by talking to AI</div>
       <h1>Learn it from Prasanth<span class="dot">.</span></h1>
+     <section class="intro-video">
+  <div class="video-heading">
+    <h2>Watch the Introduction</h2>
+    <p>Discover how to create Telugu explainer videos using AI.</p>
+  </div>
+
+  <video controls playsinline preload="metadata"
+       poster="video-thumbnail.png">
+  <source src="1.intoduction.mp4" type="video/mp4">
+</video>
+   
+</section>
       <p class="lede">Every explainer on my Instagram was made by talking to Claude. No coding and no heavy editing software. I teach you the whole process step by step, fully in Telugu.</p>
       <div class="ctas">
         <a class="btn btn-hot" href="#learn">Watch lessons 01 &amp; 02 free</a>
-        <a class="btn" href="https://wa.me/919032433496?text=Hi%20Prasanth%2C%20I%20want%20to%20buy%20the%20%E2%82%B9199%20course" target="_blank" rel="noopener">Get the course · ₹199</a>
+        <a class="btn" href="https://wa.me/919032433496?text=Hi%20Prasanth%2C%20I%20want%20to%20buy%20the%20%E2%82%B9199%20course" target="_blank" rel="noopener">Get the course ·  <s class="hero-old">₹699</s> <strong>₹199</strong></a>
       </div>
     </div>
     <div class="reel">
@@ -268,10 +325,10 @@ footer b{color:var(--fg)}
           <li>Lifetime access to every lesson</li>
           <li>30 templates and 50 prompts</li>
         </ul>
-        <div class="price-row"><b>₹199</b><span>one-time payment · lifetime access</span></div>
+        <div class="price-row"><b><s>₹699</s><span class="offer-price">₹199</span></b><span>one-time payment · lifetime access</span></div>
         <div class="ctas"><a class="btn btn-light" href="https://wa.me/919032433496?text=Hi%20Prasanth%2C%20I%20want%20to%20buy%20the%20%E2%82%B9199%20course" target="_blank" rel="noopener">Buy on WhatsApp</a><a class="btn" href="#faq">Questions</a></div>
       </div>
-      <div class="portrait" aria-label="Photo placeholder"><div><b>₹199</b><small>Full course</small></div></div>
+      <div class="portrait" aria-label="Photo placeholder"><div><b><s class="offer-old">₹699</s><br>₹199</b><small>Special offer ·Full course</small></div></div>
     </div>
     <a class="doubt" href="https://wa.me/919032433496?text=Hi%20Prasanth%2C%20I%20have%20a%20question%20about%20the%20course" target="_blank" rel="noopener">Have a doubt? Message Prasanth on WhatsApp</a>
   </div>
@@ -335,7 +392,7 @@ footer b{color:var(--fg)}
       <details><summary>What language is the course in?</summary><p>Every lesson is in Telugu, with English terms where the tools use them.</p></details>
       <details><summary>How do I get access after paying?</summary><p>You get a WhatsApp message within a few hours with the lessons, templates and community invite.</p></details>
       <details><summary>Can I earn from this?</summary><p>Yes. Many creators grow a page and then take paid work making explainers for brands and other creators. Results depend on how consistently you post.</p></details>
-      <details><summary>What do I get for ₹199?</summary><p>All 5 lessons, 30 templates and 50 prompts. You pay once and keep access.</p></details>
+      <details><summary>What do I get for ₹699 → ₹199?</summary><p>All 5 lessons, 30 templates and 50 prompts. You pay once and keep access.</p></details>
     </div>
   </div>
 </section>
@@ -355,7 +412,7 @@ footer b{color:var(--fg)}
     <div class="contact">
       <div class="eyebrow">Buy the course · ask a doubt · get a quote</div>
       <h2>Message me on WhatsApp</h2>
-      <p>Send a WhatsApp message with what you want. I reply within a few hours with payment details for the ₹199 course, or a quote for your video. Messages only, please, no calls.</p>
+      <p>Send a WhatsApp message with what you want. I reply within a few hours with payment details for the ₹199 course,<s class="offer-old">₹699</s> ₹199 or a quote for your video. Messages only, please, no calls.</p>
       <div class="mail-row">
         <span class="mail" id="mailAddr">+91 90324 33496</span>
         <a class="btn btn-hot" href="https://wa.me/919032433496?text=Hi%20Prasanth%2C%20I%20want%20to%20buy%20the%20%E2%82%B9199%20course" target="_blank" rel="noopener">Message on WhatsApp</a>
@@ -375,7 +432,7 @@ footer b{color:var(--fg)}
 
 <div class="book" role="complementary" aria-label="Buy the course">
   <span class="av">PK</span>
-  <div><b>Telugu Explainer AI Course · ₹199</b><small>5 lessons in Telugu · templates and prompts included</small></div>
+  <div><b>Telugu Explainer AI Course · <s class="offer-old">₹699</s> ₹199</b><small>5 lessons in Telugu · templates and prompts included</small></div>
   <a class="btn btn-hot" href="https://wa.me/919032433496?text=Hi%20Prasanth%2C%20I%20want%20to%20buy%20the%20%E2%82%B9199%20course" target="_blank" rel="noopener">Buy now</a>
 </div>
 
